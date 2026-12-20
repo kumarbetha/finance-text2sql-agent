@@ -10,6 +10,8 @@ Connecting an LLM directly to a SQL database introduces three serious risks: des
 
 ## Live Demo & Screenshots
 
+- **One-Click UI Deploy (Streamlit Community Cloud):** Connect `kumarbetha/finance-text2sql-agent` on [share.streamlit.io](https://share.streamlit.io) with main file path `src/app.py` (runs offline SQLite mode out of the box—no API keys needed).
+
 ```mermaid
 flowchart LR
   User["User Question + user_id"] --> PII["PII Scrubber"]
