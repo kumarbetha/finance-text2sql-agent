@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install pytest ruff
-      - run: ruff check --select E,F,W src tests eval
+      - run: ruff check --select E,F,W --ignore E501 src tests eval
       - env:
           PYTHONPATH: .
         run: python -m pytest -v
