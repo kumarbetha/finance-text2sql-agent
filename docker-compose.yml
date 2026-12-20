@@ -1,0 +1,10 @@
+services:
+  finance-ui:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env.example
+    environment:
+      - LLM_PROVIDER=mock
+    restart: unless-stopped

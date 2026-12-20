@@ -1,0 +1,8 @@
+streamlit>=1.36.0
+langchain>=0.2.10
+langchain-community>=0.2.7
+langchain-openai>=0.1.16
+SQLAlchemy>=2.0.30
+pymysql>=1.1.1
+pytest>=8.2.0
+ruff>=0.5.0
